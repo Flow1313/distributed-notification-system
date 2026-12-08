@@ -1,0 +1,16 @@
+{
+  "request_id": "req_550e8400-e29b-41d4-a716-446655440000",
+  "correlation_id": "corr_7c9e6679-7425-40de-944b-e07fc1f90ae7",
+  "user_id": "usr_1024",
+  "channel": "email",
+  "template_id": "welcome_email",
+  "locale": "en",
+  "recipient": {
+    "email": "ada@example.com",
+    "push_token": null
+  },
+  "variables": {
+    "name": "Ada"
+  },
+  "retry_count": 0
+}

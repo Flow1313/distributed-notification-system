@@ -1,0 +1,14 @@
+{
+  "success": true,
+  "data": null,
+  "error": null,
+  "message": "OK",
+  "meta": {
+    "total": 0,
+    "limit": 20,
+    "page": 1,
+    "total_pages": 0,
+    "has_next": false,
+    "has_previous": false
+  }
+}
